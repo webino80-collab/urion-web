@@ -267,30 +267,6 @@ export function TpfProcessSection() {
                 <li key={`resin-${i}`}>{line}</li>
               ))}
             </ul>
-            <div className="relative mx-auto mt-6 aspect-[1200/420] w-full overflow-hidden rounded-xl border border-white/10 sm:mt-8">
-              <div className="pointer-events-none absolute inset-0 opacity-10" aria-hidden>
-                <Image
-                  src="/box_bg.webp"
-                  alt=""
-                  fill
-                  className="object-cover"
-                  sizes={SIZES_FULL_1200}
-                  quality={80}
-                />
-              </div>
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_40%,rgba(100,100,120,0.12)_0%,transparent_55%)]" aria-hidden />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <Image
-                  src="/tech01.webp"
-                  alt={p.tech01Alt}
-                  width={1200}
-                  height={420}
-                  className="h-auto w-3/5 object-contain"
-                  sizes="(max-width: 640px) 82vw, 50vw"
-                  quality={85}
-                />
-              </div>
-            </div>
           </section>
 
           <section
