@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { fetchHeroSlides } from "@/lib/hero-fetch";
 import type { HeroSlide } from "@/lib/hero-types";
@@ -174,10 +175,19 @@ export function Landing() {
         <button
           type="button"
           onClick={scrollToTop}
-          className="inline-flex min-h-12 cursor-pointer items-center px-2 text-left text-sm font-bold tracking-[0.2em] text-zinc-300 transition-colors hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent max-lg:px-0"
+          className="group inline-flex min-h-12 cursor-pointer items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-violet-500/60 focus-visible:ring-offset-2 focus-visible:ring-offset-transparent"
           aria-label={t.landing.logoHomeAria}
         >
-          U:RION
+          <span className="inline-flex items-center rounded-xl bg-white/95 px-3 py-1.5 shadow-sm ring-1 ring-white/20 transition-colors group-hover:bg-white">
+            <Image
+              src="/images/logo.png"
+              alt="U:RION"
+              width={1024}
+              height={278}
+              loading="eager"
+              className="h-7 w-auto sm:h-8"
+            />
+          </span>
         </button>
         <div className="flex flex-wrap items-center justify-end gap-4 sm:gap-6">
           <nav

@@ -145,9 +145,9 @@ const ko: Messages = {
   },
   contactSite: {
     address:
-      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 B동 1135호",
+      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 A동 1517호",
     mapQuery:
-      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 B동 1135호",
+      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 A동 1517호",
   },
   tpf: {
     ariaLabel: "TPF 정밀 제조 프로세스",
@@ -278,9 +278,9 @@ const en: Messages = {
   },
   contactSite: {
     address:
-      "1135, Building B, Hyundai Silicon Alley Dongtan, 150 Dongtan Yeongcheon-ro, Hwaseong-si, Gyeonggi-do, Republic of Korea",
+      "1517, Building A, Hyundai Silicon Alley Dongtan, 150 Dongtan Yeongcheon-ro, Hwaseong-si, Gyeonggi-do, Republic of Korea",
     mapQuery:
-      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 B동 1135호",
+      "경기도 화성시 동탄영천로 150 현대실리콘앨리동탄 A동 1517호",
   },
   tpf: {
     ariaLabel: "TPF precision manufacturing process",
